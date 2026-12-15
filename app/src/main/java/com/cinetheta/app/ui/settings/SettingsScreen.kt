@@ -409,7 +409,7 @@ fun SettingsScreen(
                     SettingsTile(
                         icon = Icons.Outlined.Chat,
                         title = "Telegram Chat",
-                        subtitle = "Join the Cine θ community chat",
+                        subtitle = "Join the VAYLO community chat",
                         onTap = {
                             val intent = android.content.Intent(android.content.Intent.ACTION_VIEW, android.net.Uri.parse("https://t.me/CinethetaChat"))
                             try { context.startActivity(intent) } catch (e: Exception) {}
@@ -419,7 +419,7 @@ fun SettingsScreen(
                     SettingsTile(
                         icon = Icons.Outlined.Campaign,
                         title = "Telegram Channel",
-                        subtitle = "Official Cine θ updates",
+                        subtitle = "Official VAYLO updates",
                         onTap = {
                             val intent = android.content.Intent(android.content.Intent.ACTION_VIEW, android.net.Uri.parse("https://t.me/CinethetaApp"))
                             try { context.startActivity(intent) } catch (e: Exception) {}
@@ -445,7 +445,7 @@ fun SettingsScreen(
                     SettingsTile(
                         icon = Icons.Outlined.PersonOutline,
                         title = "Developer",
-                        subtitle = "Developed by Talal qadir.",
+                        subtitle = "Developed by Link-X Solution.",
                         trailing = { Spacer(modifier = Modifier.width(0.dp)) },
                         onTap = { /* No external link */ }
                     )
@@ -453,7 +453,7 @@ fun SettingsScreen(
                     SettingsTile(
                         icon = Icons.Outlined.Language,
                         title = "Official Website",
-                        subtitle = "Cine θ official site",
+                        subtitle = "VAYLO official site",
                         onTap = {
                             val intent = android.content.Intent(android.content.Intent.ACTION_VIEW,
                                 android.net.Uri.parse("https://cinetheta.github.io"))
@@ -470,7 +470,7 @@ fun SettingsScreen(
                     SettingsDivider()
                     SettingsTile(
                         icon = Icons.Filled.Favorite,
-                        title = "Support Cine θ",
+                        title = "Support VAYLO",
                         subtitle = "Donate via Binance Pay or USDT",
                         onTap = { showSupportDialog = true }
                     )
@@ -478,7 +478,7 @@ fun SettingsScreen(
                     SettingsTile(
                         icon = Icons.Outlined.Info,
                         title = "Version",
-                        subtitle = "Cine θ v${com.cinetheta.app.BuildConfig.VERSION_NAME}",
+                        subtitle = "VAYLO v${com.cinetheta.app.BuildConfig.VERSION_NAME}",
                         trailing = { Spacer(modifier = Modifier.width(0.dp)) }, // No chevron
                         onTap = { /* No action needed for version tile */ }
                     )
@@ -503,7 +503,7 @@ fun SettingsScreen(
                 text = {
                     Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
                         ThemeOptionRow(
-                            title = "Cine θ Cinema",
+                            title = "VAYLO Cinema",
                             isSelected = true,
                             onClick = { viewModel.setAppTheme("CINETHETA"); showThemeDialog = false }
                         )

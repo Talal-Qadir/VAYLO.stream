@@ -534,13 +534,13 @@ private fun SFTopBar(
                 ) {
                     Image(
                         painter = androidx.compose.ui.res.painterResource(
-                            com.cinetheta.app.R.drawable.ic_cine_theta_logo
+                            com.cinetheta.app.R.drawable.vaylo_logo
                         ),
                         contentDescription = null,
                         modifier = Modifier.size(28.dp)
                     )
                     Text(
-                        text = "Cine θ",
+                        text = "VAYLO",
                         style = MaterialTheme.typography.titleLarge.copy(
                             fontWeight = FontWeight.ExtraBold,
                             fontSize   = 22.sp,
@@ -1395,7 +1395,7 @@ fun SFLiveSportsRow(
                     modifier = Modifier
                         .size(10.dp)
                         .clip(CircleShape)
-                        .background(Color(0xFFE50914))
+                        .background(Color(0xFF7B2CBF))
                 )
                 Text(
                     text = "Live TV & Sports",
@@ -1409,13 +1409,13 @@ fun SFLiveSportsRow(
 
             Surface(
                 shape = RoundedCornerShape(12.dp),
-                color = Color(0xFFE50914).copy(alpha = 0.15f),
-                border = BorderStroke(1.dp, Color(0xFFE50914).copy(alpha = 0.4f))
+                color = Color(0xFF7B2CBF).copy(alpha = 0.15f),
+                border = BorderStroke(1.dp, Color(0xFF7B2CBF).copy(alpha = 0.4f))
             ) {
                 Text(
                     text = "${items.count { it.isLive }} LIVE",
                     style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.Bold),
-                    color = Color(0xFFE50914),
+                    color = Color(0xFF7B2CBF),
                     modifier = Modifier.padding(horizontal = 8.dp, vertical = 2.dp)
                 )
             }
@@ -1499,7 +1499,7 @@ private fun getMatchStatusInfo(item: com.cinetheta.app.data.sports.LiveSportItem
     if (is247) {
         return MatchStatusInfo(
             badgeLabel = "24/7 LIVE",
-            badgeColor = Color(0xFFE50914),
+            badgeColor = Color(0xFF7B2CBF),
             hasDot = true,
             isBreak = false,
             statusText = "24/7 Continuous Broadcast"
@@ -1515,7 +1515,7 @@ private fun getMatchStatusInfo(item: com.cinetheta.app.data.sports.LiveSportItem
             return when {
                 elapsedMin in 0..45 -> MatchStatusInfo(
                     badgeLabel = "1st Half ${elapsedMin}'",
-                    badgeColor = Color(0xFFE50914),
+                    badgeColor = Color(0xFF7B2CBF),
                     hasDot = true,
                     isBreak = false,
                     statusText = "1st Half in progress"
@@ -1534,7 +1534,7 @@ private fun getMatchStatusInfo(item: com.cinetheta.app.data.sports.LiveSportItem
                     val secondHalfMin = (elapsedMin - 15).coerceAtLeast(46)
                     MatchStatusInfo(
                         badgeLabel = "2nd Half ${secondHalfMin}'",
-                        badgeColor = Color(0xFFE50914),
+                        badgeColor = Color(0xFF7B2CBF),
                         hasDot = true,
                         isBreak = false,
                         statusText = "2nd Half in progress"
@@ -1549,7 +1549,7 @@ private fun getMatchStatusInfo(item: com.cinetheta.app.data.sports.LiveSportItem
                 )
                 else -> MatchStatusInfo(
                     badgeLabel = "LIVE",
-                    badgeColor = Color(0xFFE50914),
+                    badgeColor = Color(0xFF7B2CBF),
                     hasDot = true,
                     isBreak = false,
                     statusText = "Live match in progress"
@@ -1565,7 +1565,7 @@ private fun getMatchStatusInfo(item: com.cinetheta.app.data.sports.LiveSportItem
 
             return MatchStatusInfo(
                 badgeLabel = if (timeBadge != null) "LIVE ($timeBadge)" else "LIVE",
-                badgeColor = Color(0xFFE50914),
+                badgeColor = Color(0xFF7B2CBF),
                 hasDot = true,
                 isBreak = false,
                 statusText = "Live stream in progress"
@@ -1573,7 +1573,7 @@ private fun getMatchStatusInfo(item: com.cinetheta.app.data.sports.LiveSportItem
         } else {
             return MatchStatusInfo(
                 badgeLabel = "LIVE",
-                badgeColor = Color(0xFFE50914),
+                badgeColor = Color(0xFF7B2CBF),
                 hasDot = true,
                 isBreak = false,
                 statusText = "Live stream"

@@ -116,7 +116,7 @@ object SupportManager {
 }
 
 /**
- * CineTheta branded Logo Badge with rounded corners, subtle glowing border, and dark backdrop.
+ * VAYLO branded logo badge with rounded corners, subtle glowing border, and dark backdrop.
  */
 @Composable
 fun CineThetaLogoBadge(
@@ -131,7 +131,7 @@ fun CineThetaLogoBadge(
             .border(
                 width = 1.5.dp,
                 brush = Brush.linearGradient(
-                    listOf(Color(0xFF42D9D0), Color(0xFF4F8FFF), Color(0xFF42D9D0))
+                    listOf(Color(0xFF7B2CBF), Color(0xFF4CC9F0), Color(0xFF3A0CA3))
                 ),
                 shape = RoundedCornerShape(16.dp)
             )
@@ -139,8 +139,8 @@ fun CineThetaLogoBadge(
         contentAlignment = Alignment.Center
     ) {
         Image(
-            painter = painterResource(com.cinetheta.app.R.drawable.ic_cine_theta_logo),
-            contentDescription = "Cine θ logo",
+            painter = painterResource(com.cinetheta.app.R.drawable.vaylo_logo),
+            contentDescription = "VAYLO logo",
             modifier = Modifier.size(size * 0.72f)
         )
     }
@@ -173,7 +173,7 @@ fun AdReturnLifecycleTracker(
 
 /**
  * Beautiful in-app popup shown when user returns to the app after viewing an ad for at least 15 seconds.
- * Features official CineTheta app logo, gratitude message, and confirmation badge.
+ * Features the official VAYLO logo, gratitude message, and confirmation badge.
  */
 @Composable
 fun ThankYouSupportDialog(
@@ -189,7 +189,7 @@ fun ThankYouSupportDialog(
         },
         title = {
             Text(
-                text = "Thank You for Supporting Cine θ!",
+                text = "Thank You for Supporting VAYLO!",
                 fontWeight = FontWeight.Bold,
                 fontSize = 19.sp,
                 color = Color.White,
@@ -238,7 +238,7 @@ fun ThankYouSupportDialog(
         confirmButton = {
             Button(
                 onClick = onDismiss,
-                colors = ButtonDefaults.buttonColors(containerColor = Color(0xFFE50914)),
+                colors = ButtonDefaults.buttonColors(containerColor = Color(0xFF7B2CBF)),
                 shape = RoundedCornerShape(10.dp),
                 modifier = Modifier.fillMaxWidth()
             ) {
@@ -285,7 +285,7 @@ fun HomeSupportDialog(
         },
         title = {
             Text(
-                text = "Supporting Cine θ",
+                text = "Supporting VAYLO",
                 fontWeight = FontWeight.ExtraBold,
                 fontSize = 20.sp,
                 color = Color.White,
@@ -312,7 +312,7 @@ fun HomeSupportDialog(
                     modifier = Modifier
                         .fillMaxWidth()
                         .clip(RoundedCornerShape(12.dp))
-                        .background(Color(0xFFE50914).copy(alpha = 0.15f))
+                        .background(Color(0xFF7B2CBF).copy(alpha = 0.15f))
                         .padding(vertical = 12.dp),
                     contentAlignment = Alignment.Center
                 ) {
@@ -347,7 +347,7 @@ fun FullSupportCineThetaDialog(
         },
         title = {
             Text(
-                text = "Support Cine θ",
+                text = "Support VAYLO",
                 fontWeight = FontWeight.Bold,
                 fontSize = 20.sp,
                 color = Color.White,
@@ -361,7 +361,7 @@ fun FullSupportCineThetaDialog(
                 verticalArrangement = Arrangement.spacedBy(12.dp)
             ) {
                 Text(
-                    text = "Cine θ is free and open-source. Your contribution helps maintain scraping servers, API costs, and continuous updates!",
+                    text = "VAYLO is free and open-source. Your contribution helps maintain servers, API costs, and continuous updates!",
                     fontSize = 13.sp,
                     color = Color.White.copy(alpha = 0.75f),
                     textAlign = TextAlign.Center,
@@ -374,7 +374,7 @@ fun FullSupportCineThetaDialog(
                         .fillMaxWidth()
                         .clip(RoundedCornerShape(12.dp))
                         .background(Color(0xFF23232A))
-                        .border(1.dp, Color(0xFFE50914).copy(alpha = 0.45f), RoundedCornerShape(12.dp))
+                        .border(1.dp, Color(0xFF7B2CBF).copy(alpha = 0.45f), RoundedCornerShape(12.dp))
                         .clickable {
                             SupportManager.openAd(context)
                             onWatchAdSuccess?.invoke()
@@ -605,7 +605,7 @@ fun FullSupportCineThetaDialog(
         confirmButton = {
             Button(
                 onClick = onDismiss,
-                colors = ButtonDefaults.buttonColors(containerColor = Color(0xFFE50914)),
+                colors = ButtonDefaults.buttonColors(containerColor = Color(0xFF7B2CBF)),
                 shape = RoundedCornerShape(8.dp),
                 modifier = Modifier.fillMaxWidth()
             ) {
@@ -695,7 +695,7 @@ fun NetMirrorBypassAdDialog(
                     modifier = Modifier
                         .fillMaxWidth()
                         .clip(RoundedCornerShape(8.dp))
-                        .background(Color(0xFFE50914).copy(alpha = 0.12f))
+                        .background(Color(0xFF7B2CBF).copy(alpha = 0.12f))
                         .padding(vertical = 6.dp),
                     contentAlignment = Alignment.Center
                 ) {
@@ -710,7 +710,7 @@ fun NetMirrorBypassAdDialog(
                 // Primary Action Button
                 Button(
                     onClick = onWatchAd,
-                    colors = ButtonDefaults.buttonColors(containerColor = Color(0xFFE50914)),
+                    colors = ButtonDefaults.buttonColors(containerColor = Color(0xFF7B2CBF)),
                     shape = RoundedCornerShape(10.dp),
                     modifier = Modifier.fillMaxWidth()
                 ) {

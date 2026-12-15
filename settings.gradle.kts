@@ -23,5 +23,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "CineTheta"
+rootProject.name = "VAYLO"
 include(":app")

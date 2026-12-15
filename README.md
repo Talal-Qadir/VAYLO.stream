@@ -1,7 +1,7 @@
 <p align="center">
-  <img src="app/src/main/res/drawable-nodpi/ic_launcher_foreground_logo.png" width="150" alt="Cine θ logo">
+  <img src="app/src/main/res/drawable-nodpi/vaylo_logo.png" width="150" alt="VAYLO logo">
 </p>
-<h1 align="center">Cine θ</h1>
+<h1 align="center">VAYLO</h1>
 
 <p align="center">
   <strong>A sleek, modern, multi-provider video streaming & downloading app for Android.</strong>
@@ -22,8 +22,8 @@
 
 - 🎬 **Multi-Provider Scraping:** Automatically aggregates streams from various providers (MovieBox, NetMirror, etc.) to ensure the highest quality links.
 - ⚡ **Native Player:** Seamless playback experience with advanced controls, built on ExoPlayer/Media3.
-- 📥 **Background Downloading:** Download your favorite movies and episodes directly to your device (`Downloads/CineTheta`) with auto-resume support.
-- 🚀 **SaveTheta Integration:** Fully integrated with the official **[SaveTheta](https://github.com/cinetheta/SaveTheta)** downloader—an all-in-one yt-dlp & FFmpeg engine that can download from Cine θ and 1000+ external websites like YouTube, TikTok, Instagram, and Reddit!
+- 📥 **Background Downloading:** Download your favorite movies and episodes directly to your device with auto-resume support.
+- 🚀 **SaveTheta Integration:** Fully integrated with the official **[SaveTheta](https://github.com/cinetheta/SaveTheta)** downloader—an all-in-one yt-dlp & FFmpeg engine that can download from VAYLO and 1000+ external websites like YouTube, TikTok, Instagram, and Reddit!
 - 🎨 **Modern UI:** A beautiful, buttery-smooth user interface built entirely with Jetpack Compose and Material 3.
 - 🔄 **In-App Updater:** Stay up-to-date with seamless, OTA (Over-The-Air) automatic updates directly from GitHub Releases.
 - 🚫 **No Ads:** Completely ad-free, uninterrupted streaming experience.
@@ -91,25 +91,25 @@
 ### Build Instructions
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/CineTheta.git
+   git clone https://github.com/Talal-Qadir/VAYLO.stream.git
    ```
 2. Open the project in Android Studio.
 3. Sync Gradle and hit **Run** (`Shift + F10`).
 
 ## 💖 Support the Project
 
-If you love **Cine θ** and want to support ongoing server maintenance, provider scraping fixes, and new features, consider donating:
+If you love **VAYLO** and want to support ongoing server maintenance, provider scraping fixes, and new features, consider donating:
 
 | Method | Details | Network / Note |
 | :--- | :--- | :--- |
 | 🟡 **Binance Pay** | `1041683310` | Instant, 0% fees |
 | 🟢 **USDT** | `TJEbUfurBzdNhFARk6STdzNKAKpuQR5g6j` | **Tron (TRC-20)** |
 
-*Every bit of support helps keep Cine θ active, open-source, and ad-free!*
+*Every bit of support helps keep VAYLO active, open-source, and ad-free!*
 
 ## ⚖️ Disclaimer
 
-**Cine θ** is purely a client-side application. It does not host, store, or distribute any copyrighted media files. The app acts merely as a search tool and media player that scrapes public websites. The developers of Cine θ have no affiliation with the content providers and take no responsibility for the content accessed through the application. Use this software responsibly and in accordance with your local laws.
+**VAYLO** is purely a client-side application. It does not host, store, or distribute any copyrighted media files. The app acts merely as a search tool and media player that scrapes public websites. The developers of VAYLO have no affiliation with the content providers and take no responsibility for the content accessed through the application. Use this software responsibly and in accordance with your local laws.
 
 ## 🤝 Contributing
 
@@ -129,7 +129,11 @@ A massive thank you to the developers and projects that made this possible throu
 - **[Cloudstream](https://github.com/recloudstream/cloudstream)**
 - **[Skystream](https://github.com/recloudstream/cloudstream)** (and related forks)
 
-We deeply appreciate your incredible work, which has been an invaluable resource for learning and building Cine θ.
+We deeply appreciate your incredible work, which has been an invaluable resource for learning and building VAYLO.
+
+## Publish the website
+
+The GitHub Pages site is in `docs/`. In the repository, open **Settings → Pages**, choose **Deploy from a branch**, select `main` and `/docs`, then save. GitHub will publish the site at `https://talal-qadir.github.io/VAYLO.stream/`.
 
 ---
 <p align="center">Made with ❤️ for the open-source community.</p>

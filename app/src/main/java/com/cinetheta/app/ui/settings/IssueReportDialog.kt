@@ -320,7 +320,7 @@ fun IssueReportDialog(
                                     dohName = dohProviderName
                                 )
                                 val clipboard = context.getSystemService(Context.CLIPBOARD_SERVICE) as ClipboardManager
-                                clipboard.setPrimaryClip(ClipData.newPlainText("Cine θ Issue Report", formattedBody))
+                                clipboard.setPrimaryClip(ClipData.newPlainText("VAYLO Issue Report", formattedBody))
                                 Toast.makeText(context, "Issue details copied to clipboard!", Toast.LENGTH_SHORT).show()
                             }
                         ) {
@@ -371,7 +371,7 @@ private fun buildIssueMarkdown(
 
     if (attachDiagnostics) {
         sb.append("### Diagnostics\n")
-        sb.append("- **App Version:** Cine θ v${BuildConfig.VERSION_NAME} (Build ${BuildConfig.VERSION_CODE})\n")
+        sb.append("- **App Version:** VAYLO v${BuildConfig.VERSION_NAME} (Build ${BuildConfig.VERSION_CODE})\n")
         sb.append("- **Device:** ${Build.MANUFACTURER.replaceFirstChar { it.uppercase() }} ${Build.MODEL}\n")
         sb.append("- **Android OS:** Android ${Build.VERSION.RELEASE} (API ${Build.VERSION.SDK_INT})\n")
         sb.append("- **Active Provider:** $providerName\n")

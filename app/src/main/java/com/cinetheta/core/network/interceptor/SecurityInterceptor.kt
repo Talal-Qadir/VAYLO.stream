@@ -63,7 +63,7 @@ class SecurityInterceptor : Interceptor {
                 tag = TAG
             )
             throw SecurityException(
-                "Cine θ only allows HTTPS requests. " +
+                "VAYLO only allows HTTPS requests. " +
                 "Blocked: ${request.url}"
             )
         }

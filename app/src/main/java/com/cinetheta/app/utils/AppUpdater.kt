@@ -917,7 +917,7 @@ private fun UpToDateDialogContent(
                 Spacer(modifier = Modifier.height(12.dp))
 
                 Text(
-                    text = "You have the latest version of Cine θ installed. No new updates are available at this time.",
+                    text = "You have the latest version of VAYLO installed. No new updates are available at this time.",
                     fontSize = 13.sp,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                     textAlign = TextAlign.Center,

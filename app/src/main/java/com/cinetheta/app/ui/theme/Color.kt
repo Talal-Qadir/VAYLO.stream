@@ -2,23 +2,23 @@ package com.cinetheta.app.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
-// ── CineTheta Design Tokens ──────────────────────────────────────────────────
+// ── VAYLO Design Tokens ──────────────────────────────────────────────────────
 // Mirrors globals.css CSS variables for Android ↔ Web visual parity
 
 // Backgrounds
-val SFBgPrimary       = Color(0xFF0B0B0F)
-val SFBgSecondary     = Color(0xFF111116)
-val SFBgCard          = Color(0xFF17171D)
-val SFBgSurface       = Color(0xFF17171D)
-val SFBgElevated      = Color(0xFF202027)
-val SFBgNavBar        = Color(0xFF111116)
+val SFBgPrimary       = Color(0xFF0A0915)
+val SFBgSecondary     = Color(0xFF11101B)
+val SFBgCard          = Color(0xFF171623)
+val SFBgSurface       = Color(0xFF171623)
+val SFBgElevated      = Color(0xFF20202D)
+val SFBgNavBar        = Color(0xFF11101B)
 val SFBgTopBar        = Color(0x99000000)  // Scrolled top bar (60% black)
 
 // Brand Accent
-val SFAccent          = Color(0xFFE50914)
-val SFAccentDim       = Color(0xFFB20710)
-val SFAccentAlt       = Color(0xFFB20710)
-val SFAccentGlow      = Color(0x26E50914)
+val SFAccent          = Color(0xFF7B2CBF)
+val SFAccentDim       = Color(0xFF3A0CA3)
+val SFAccentAlt       = Color(0xFF4CC9F0)
+val SFAccentGlow      = Color(0x267B2CBF)
 
 // Text
 val SFTextPrimary     = Color(0xFFFFFFFF)
@@ -44,7 +44,7 @@ val SFHeroGradEnd     = Color(0xFF0B0B0F)  // Full bg color (gradient end)
 
 // Player
 val SFPlayerBg        = Color(0xFF000000)  // Pure black player background
-val SFProgressActive  = Color(0xFFE50914)
+val SFProgressActive  = Color(0xFF7B2CBF)
 val SFProgressBg      = Color(0x33FFFFFF)  // Seek bar track
 
 // State

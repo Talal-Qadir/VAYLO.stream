@@ -42,7 +42,7 @@ object ExtractorRegistry {
      */
     val DEFAULT_MANIFEST = ExtractorRegistryManifest(
         meta = RegistryMeta(
-            description = "CineTheta Extractor Registry default offline manifest",
+            description = "VAYLO Extractor Registry default offline manifest",
             version     = "1.0.0",
             updatedAt   = "2026-07-30"
         ),

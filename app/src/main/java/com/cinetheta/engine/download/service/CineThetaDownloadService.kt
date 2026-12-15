@@ -136,7 +136,7 @@ class CineThetaDownloadService : Service() {
             PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE
         )
 
-        val logoId = resources.getIdentifier("ic_launcher_foreground_logo", "drawable", packageName)
+        val logoId = resources.getIdentifier("vaylo_logo", "drawable", packageName)
         val appLogo = if (logoId != 0) {
             runCatching {
                 android.graphics.BitmapFactory.decodeResource(resources, logoId)
@@ -144,7 +144,7 @@ class CineThetaDownloadService : Service() {
         } else null
 
         return NotificationCompat.Builder(this, CHANNEL_ID)
-            .setContentTitle("Cine θ Downloader")
+            .setContentTitle("VAYLO Downloader")
             .setContentText("Initializing download engine...")
             .setSmallIcon(android.R.drawable.stat_sys_download)
             .apply { if (appLogo != null) setLargeIcon(appLogo) }
@@ -189,7 +189,7 @@ class CineThetaDownloadService : Service() {
 
         val contentText = "${activeItem.progressPercent}% • ${activeItem.formattedDownloadedSize} / ${activeItem.formattedSize} • $speedText$etaText"
 
-        val activeLogoId = resources.getIdentifier("ic_launcher_foreground_logo", "drawable", packageName)
+        val activeLogoId = resources.getIdentifier("vaylo_logo", "drawable", packageName)
         val activeLogo = if (activeLogoId != 0) {
             runCatching {
                 android.graphics.BitmapFactory.decodeResource(resources, activeLogoId)
