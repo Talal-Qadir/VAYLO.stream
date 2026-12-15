@@ -1,0 +1,30 @@
+# Environment Setup
+
+## local.properties template
+
+```properties
+TMDB_API_KEY=
+ADMOB_ENABLED=false
+ADMOB_APP_ID=ca-app-pub-3940256099942544~3347511713
+ADMOB_BANNER_ID=ca-app-pub-3940256099942544/6300978111
+ADMOB_INTERSTITIAL_ID=ca-app-pub-3940256099942544/1033173712
+ADMOB_REWARDED_ID=ca-app-pub-3940256099942544/5224354917
+ADMOB_NATIVE_ID=ca-app-pub-3940256099942544/2247696110
+GITHUB_OWNER=Talal-Qadir
+GITHUB_REPO=VAYLO-android
+VAYLO_BACKEND_URL=
+VAYLO_RELEASE_STORE_FILE=
+VAYLO_RELEASE_STORE_PASSWORD=
+VAYLO_RELEASE_KEY_ALIAS=
+VAYLO_RELEASE_KEY_PASSWORD=
+```
+
+## Validation
+
+Run:
+
+```powershell
+.\scripts\vaylo-configure.ps1 -ValidateOnly
+```
+
+The script does not collect or transmit credentials.
