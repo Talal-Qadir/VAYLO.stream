@@ -1,7 +1,7 @@
 <p align="center">
   <img src="app/src/main/res/drawable-nodpi/ic_launcher_foreground_logo.png" width="150" alt="Cine θ logo">
 </p>
-<h1 align="center">Cine θ</h1>
+<h1 align="center">Vaylo</h1>
 
 <p align="center">
   <strong>A sleek, modern, multi-provider video streaming & downloading app for Android.</strong>
