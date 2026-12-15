@@ -1,7 +1,11 @@
 <p align="center">
   <img src="app/src/main/res/drawable-nodpi/vaylo_logo.png" width="150" alt="VAYLO logo">
 </p>
+<<<<<<< HEAD
 <h1 align="center">VAYLO</h1>
+=======
+<h1 align="center">Vaylo</h1>
+>>>>>>> origin/main
 
 <p align="center">
   <strong>A sleek, modern, multi-provider video streaming & downloading app for Android.</strong>
