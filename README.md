@@ -1,143 +1,296 @@
-<p align="center">
-  <img src="app/src/main/res/drawable-nodpi/vaylo_logo.png" width="150" alt="VAYLO logo">
-</p>
-<<<<<<< HEAD
-<h1 align="center">VAYLO</h1>
-=======
-<h1 align="center">Vaylo</h1>
->>>>>>> origin/main
+# VAYLO
 
 <p align="center">
-  <strong>A sleek, modern, multi-provider video streaming & downloading app for Android.</strong>
+  <img src="app/src/main/res/drawable-nodpi/vaylo_logo.png" width="150" alt="VAYLO app logo">
 </p>
 
+<p align="center">
+  <strong>A native Android movie and TV streaming application built with Jetpack Compose.</strong>
+</p>
 
-## 📝 Changelog v1.0.4
-- **HDHub4u Fixes:** Subtitles now correctly load via HubCloud/VidStack track extraction.
-- **NetMirror Improvements:** Implemented silent background pre-warming for Cloudflare verification. No more 37-second waits when clicking a movie!
-- **Smooth Plugin Switcher:** Removed hard app reloads. Changing plugins now smoothly refreshes the UI without a black screen.
-- **Home Screen Overhaul:** 
-  - Added *Pakistani TV Shows (Use MovieBox)*
-  - Filtered *Indian Web Series* to strictly exclude daily TV soaps
-  - Added *USA Series*, *English Series*, and *English Movies* sections.
-- **Anime Renames:** Rebranded internal anime plugins to *Animedekho* and *Toonstream*.
+<p align="center">
+  <a href="https://app.nexoradev.sbs">Official Website</a>
+  ·
+  <a href="https://github.com/Talal-Qadir/VAYLO.stream/releases/latest">Latest Release</a>
+  ·
+  <a href="https://github.com/Talal-Qadir/VAYLO.stream/issues">Report an Issue</a>
+</p>
 
-## ✨ Features
+---
 
-- 🎬 **Multi-Provider Scraping:** Automatically aggregates streams from various providers (MovieBox, NetMirror, etc.) to ensure the highest quality links.
-- ⚡ **Native Player:** Seamless playback experience with advanced controls, built on ExoPlayer/Media3.
-- 📥 **Background Downloading:** Download your favorite movies and episodes directly to your device with auto-resume support.
-- 🚀 **SaveTheta Integration:** Fully integrated with the official **[SaveTheta](https://github.com/cinetheta/SaveTheta)** downloader—an all-in-one yt-dlp & FFmpeg engine that can download from VAYLO and 1000+ external websites like YouTube, TikTok, Instagram, and Reddit!
-- 🎨 **Modern UI:** A beautiful, buttery-smooth user interface built entirely with Jetpack Compose and Material 3.
-- 🔄 **In-App Updater:** Stay up-to-date with seamless, OTA (Over-The-Air) automatic updates directly from GitHub Releases.
-- 🚫 **No Ads:** Completely ad-free, uninterrupted streaming experience.
+## About VAYLO
 
-## 📸 Screenshots
+VAYLO is a modern Android application for discovering movies and TV shows and finding playable streams through provider integrations. It combines TMDB metadata, provider search and resolution, native playback engines, local media management, and a Jetpack Compose interface.
 
-<table align="center">
+VAYLO is a streaming client. It does not host or distribute movie or TV media files.
+
+## Features
+
+- Movie and TV show discovery using TMDB metadata
+- Home categories, explore pages, and dedicated see-all collections
+- Search across the catalog and provider-specific search
+- Registered streaming provider integrations
+- Stream resolution, merging, filtering, and fallback handling
+- Media3/ExoPlayer and LibVLC playback engines
+- HLS and direct stream playback support
+- Picture-in-Picture, fullscreen, and aspect-ratio controls
+- Multi-audio track and subtitle selection where provided by a stream
+- Episode navigation and next-episode support
+- Continue-watching playback progress
+- My List/bookmarks and local watch/search history
+- Download queue and local downloads management
+- Live TV and sports-related screens
+- YouTube/provider search support
+- Light and dark theme options
+- GitHub Releases update checking
+- Optional AdMob integration controlled through local build configuration
+
+## Movies and TV Shows
+
+VAYLO uses TMDB for movie and TV metadata, including:
+
+- Popular and trending titles
+- Genre, language, region, and network collections
+- Search results
+- Movie and show details
+- Seasons and episode information
+- Similar-title suggestions
+- Artwork and backdrop imagery
+
+Provider-specific search and detail flows are separate from catalog metadata and may expose additional sources or episode data.
+
+## Streaming Experience
+
+The app includes a hybrid player that can use Media3/ExoPlayer or LibVLC according to runtime settings and stream format. The player can expose available audio tracks and subtitles, adjust playback speed and aspect ratio, resume previously watched positions, navigate TV episodes, and enter Picture-in-Picture mode.
+
+Subtitle sources include provider-provided subtitles and OpenSubtitles integration when a matching IMDB identifier and stream information are available.
+
+## Screenshots
+
+<table>
   <tr>
-    <td align="center"><b>Home Page (Dark)</b></td>
-    <td align="center"><b>Home Page (Light)</b></td>
+    <td align="center"><b>Home - Dark</b></td>
+    <td align="center"><b>Home - Light</b></td>
   </tr>
   <tr>
-    <td><img src="Screenshots/home%20page/homepage-dark.jpg" width="280"/></td>
-    <td><img src="Screenshots/home%20page/homepage-light.jpg" width="280"/></td>
+    <td><img src="Screenshots/home%20page/homepage-dark.jpg" width="300" alt="VAYLO dark home screen"></td>
+    <td><img src="Screenshots/home%20page/homepage-light.jpg" width="300" alt="VAYLO light home screen"></td>
   </tr>
   <tr>
-    <td align="center"><b>Premium Details (Dark)</b></td>
-    <td align="center"><b>Premium Details (Light)</b></td>
+    <td align="center"><b>Search</b></td>
+    <td align="center"><b>Media Details</b></td>
   </tr>
   <tr>
-    <td><img src="Screenshots/detail%20card/Screenshot_20260913-123618.jpg" width="280"/></td>
-    <td><img src="Screenshots/detail%20card/Screenshot_20260913-123258.jpg" width="280"/></td>
+    <td><img src="Screenshots/Search/Screenshot_20260913-123520.jpg" width="300" alt="VAYLO search screen"></td>
+    <td><img src="Screenshots/detail%20card/Screenshot_20260913-123618.jpg" width="300" alt="VAYLO media details"></td>
   </tr>
   <tr>
-    <td align="center"><b>Search & Filters (Dark)</b></td>
-    <td align="center"><b>Search & Filters (Light)</b></td>
+    <td align="center"><b>Video Player</b></td>
+    <td align="center"><b>Audio and Subtitles</b></td>
   </tr>
   <tr>
-    <td><img src="Screenshots/Search/Screenshot_20260913-123520.jpg" width="280"/></td>
-    <td><img src="Screenshots/Search/Screenshot_20260913-123452.jpg" width="280"/></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Native Video Player</b></td>
-    <td align="center"><b>Multi-Audio & Subs Selection</b></td>
-  </tr>
-  <tr>
-    <td><img src="Screenshots/player/overall-player.jpg" width="280"/></td>
-    <td><img src="Screenshots/player/multi-audio.jpg" width="280"/></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Downloads (Dark)</b></td>
-    <td align="center"><b>Settings (Light)</b></td>
-  </tr>
-  <tr>
-    <td><img src="Screenshots/download/download-dark.jpg" width="280"/></td>
-    <td><img src="Screenshots/setting/setting-light.jpg" width="280"/></td>
+    <td><img src="Screenshots/player/overall-player.jpg" width="300" alt="VAYLO video player"></td>
+    <td><img src="Screenshots/player/multi-audio.jpg" width="300" alt="VAYLO audio and subtitle controls"></td>
   </tr>
 </table>
 
-## 🛠️ Tech Stack
+## Technology Stack
 
-- **Language:** [Kotlin](https://kotlinlang.org/)
-- **UI Toolkit:** [Jetpack Compose](https://developer.android.com/jetpack/compose)
-- **Architecture:** MVVM (Model-View-ViewModel)
-- **Networking:** [OkHttp](https://square.github.io/okhttp/) & [Retrofit](https://square.github.io/retrofit/)
-- **Media Playback:** [AndroidX Media3 (ExoPlayer)](https://developer.android.com/media/media3)
-- **Dependency Injection:** [Hilt](https://dagger.dev/hilt/)
+| Area | Technology |
+|---|---|
+| Language | Kotlin |
+| UI | Jetpack Compose and Material 3 |
+| Navigation | Jetpack Navigation Compose |
+| Media | AndroidX Media3/ExoPlayer and LibVLC |
+| Networking | OkHttp and Retrofit |
+| Data formats | Gson and Kotlin Serialization |
+| Local data | SQLite, DAOs, and SharedPreferences |
+| Metadata | TMDB |
+| Subtitles | OpenSubtitles-compatible Stremio endpoint and provider subtitles |
+| Images | Coil |
+| HTML parsing | Jsoup |
+| Extraction | NewPipe Extractor and provider-specific extractors |
+| Build | Gradle Kotlin DSL |
+| Android | Minimum SDK 24, target SDK 34 |
 
-## 🚀 Getting Started
+## Architecture
 
-### Prerequisites
-- Android Studio (Latest Stable Version)
-- Android SDK API Level 24+ (Android 7.0+)
+VAYLO uses a Compose UI with MVVM-style ViewModels and hand-written dependency modules. Streaming functionality is organized into provider, domain, engine, extractor, and player layers.
 
-### Build Instructions
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/Talal-Qadir/VAYLO.stream.git
-   ```
-2. Open the project in Android Studio.
-3. Sync Gradle and hit **Run** (`Shift + F10`).
+```text
+app/src/main/java/com/cinetheta/
+├── app/
+│   ├── ui/            Compose screens and ViewModels
+│   ├── data/          Repositories, metadata, bookmarks, and history
+│   └── di/            Application dependency wiring
+├── core/              Networking, caching, and shared utilities
+├── domain/            Models and repository interfaces
+├── engine/            Matching, stream merging, and downloads
+├── providers/         Provider implementations
+├── extractors/        Stream host extractors
+├── player/            Media3/VLC player, tracks, and resume state
+└── data/              Local JSON/download storage
+```
 
-## 💖 Support the Project
+The package and namespace retain the original `com.cinetheta` source identity as an implementation detail. The application name and public-facing brand are **VAYLO**.
 
-If you love **VAYLO** and want to support ongoing server maintenance, provider scraping fixes, and new features, consider donating:
+## Registered Integrations
 
-| Method | Details | Network / Note |
-| :--- | :--- | :--- |
-| 🟡 **Binance Pay** | `1041683310` | Instant, 0% fees |
-| 🟢 **USDT** | `TJEbUfurBzdNhFARk6STdzNKAKpuQR5g6j` | **Tron (TRC-20)** |
+The source registers provider implementations for:
 
-*Every bit of support helps keep VAYLO active, open-source, and ad-free!*
+- Castle TV
+- UHD Movies
+- PirateXplay
+- MovieBox
+- NetMirror
+- AnimeDekho
+- ToonStream
+- HDHub
+- 4K HDHub
+- YouTube/NewPipe
 
-## ⚖️ Disclaimer
+Provider availability, region support, links, and resolution behavior can vary. Provider authorization should be reviewed before redistribution or release.
 
-**VAYLO** is purely a client-side application. It does not host, store, or distribute any copyrighted media files. The app acts merely as a search tool and media player that scrapes public websites. The developers of VAYLO have no affiliation with the content providers and take no responsibility for the content accessed through the application. Use this software responsibly and in accordance with your local laws.
+## API Integrations and Configuration
 
-## 🤝 Contributing
+### TMDB
 
-Pull requests are welcome! If you'd like to add a new provider or fix a bug:
+TMDB is used for movie and TV metadata. Configure a TMDB API key locally:
+
+```properties
+# local.properties
+TMDB_API_KEY=YOUR_TMDB_API_KEY
+```
+
+### GitHub Releases
+
+The in-app updater reads GitHub configuration from `local.properties`:
+
+```properties
+GITHUB_OWNER=Talal-Qadir
+GITHUB_REPO=VAYLO-android
+```
+
+### Optional AdMob
+
+AdMob support is compile-time configuration and is disabled by default. Do not commit production credentials or IDs.
+
+```properties
+ADMOB_ENABLED=false
+ADMOB_APP_ID=YOUR_ADMOB_APP_ID
+ADMOB_BANNER_ID=YOUR_ADMOB_BANNER_ID
+ADMOB_INTERSTITIAL_ID=YOUR_ADMOB_INTERSTITIAL_ID
+ADMOB_REWARDED_ID=YOUR_ADMOB_REWARDED_ID
+ADMOB_NATIVE_ID=YOUR_ADMOB_NATIVE_ID
+```
+
+### Release Signing
+
+Configure release signing only in local properties:
+
+```properties
+VAYLO_RELEASE_STORE_FILE=C:/secure/path/vaylo-release.jks
+VAYLO_RELEASE_STORE_PASSWORD=YOUR_STORE_PASSWORD
+VAYLO_RELEASE_KEY_ALIAS=YOUR_KEY_ALIAS
+VAYLO_RELEASE_KEY_PASSWORD=YOUR_KEY_PASSWORD
+```
+
+The signing keystore and passwords must not be committed.
+
+## Installation
+
+### Android Requirements
+
+- Android 7.0 (API 24) or newer
+- Android Studio with JDK 17
+- Android SDK configured for compile SDK 36
+
+### Download a Release
+
+Download an APK from the [latest VAYLO release](https://github.com/Talal-Qadir/VAYLO.stream/releases/latest).
+
+On Android:
+
+1. Download the APK.
+2. Allow installation from your browser or file manager if prompted.
+3. Install and open VAYLO.
+
+### Build from Source
+
+```bash
+git clone https://github.com/Talal-Qadir/VAYLO.stream.git
+cd VAYLO.stream
+```
+
+Open the project in Android Studio, add local configuration values to `local.properties`, and run the `app` module.
+
+Command-line debug build:
+
+```bash
+./gradlew assembleDebug
+```
+
+Windows:
+
+```powershell
+.\gradlew.bat assembleDebug
+```
+
+The generated debug APK will be under `app/build/outputs/apk/`.
+
+To prepare a release build:
+
+```bash
+./gradlew assembleRelease
+```
+
+Configure signing properties before building a signed release.
+
+## Permissions
+
+The application declares the permissions needed for network access, downloads, notifications, installation updates, external player integration, and local video playback. These may include:
+
+- Internet and network state
+- Post notifications
+- Foreground service
+- Wake lock
+- Local media/video access
+- Request package installation for in-app updates
+- Optional advertising ID
+
+Availability and runtime behavior depend on Android version and user settings.
+
+## Privacy
+
+VAYLO may make network requests to TMDB, provider hosts, subtitle services, streaming CDNs, GitHub Releases, and optional advertising services. Availability and legal use of third-party services depend on their own policies.
+
+The app stores some bookmarks, watch history, search history, settings, playback progress, and download metadata locally on the device. Review provider and service privacy policies before use. Do not enter private or sensitive information into provider-specific fields.
+
+Firebase, AdMob, analytics, and account integrations require separate VAYLO-owned configuration. Existing third-party credentials must not be reused without authorization.
+
+## Website
+
+- Website: https://app.nexoradev.sbs
+- Repository: https://github.com/Talal-Qadir/VAYLO.stream
+- Releases: https://github.com/Talal-Qadir/VAYLO.stream/releases
+
+## Disclaimer
+
+VAYLO is a media discovery and playback client. It does not host, upload, store, or distribute any media files. Stream availability depends on external providers and internet sources. Users are responsible for ensuring that their use complies with applicable copyright laws and local regulations.
+
+VAYLO has no control over third-party providers or the content made available by them.
+
+## Contributing
+
+Contributions are welcome. Before submitting a change:
+
 1. Fork the repository.
-2. Create your feature branch (`git checkout -b feature/NewProvider`).
-3. Commit your changes (`git commit -m 'Add some feature'`).
-4. Push to the branch (`git push origin feature/NewProvider`).
-5. Open a Pull Request.
+2. Create a focused feature or fix branch.
+3. Preserve the existing application package unless a package migration is explicitly planned.
+4. Do not commit API keys, signing files, credentials, or private configuration.
+5. Add or update tests for behavior changes.
+6. Open a pull request describing the implementation and validation.
 
+## License
 
-## 🙌 Acknowledgements & Credits
-
-A massive thank you to the developers and projects that made this possible through open-source inspiration and learning:
-- **[phisher](https://github.com/phisher)**
-- **[nivinCNC](https://github.com/nivinCNC)**
-- **[Cloudstream](https://github.com/recloudstream/cloudstream)**
-- **[Skystream](https://github.com/recloudstream/cloudstream)** (and related forks)
-
-We deeply appreciate your incredible work, which has been an invaluable resource for learning and building VAYLO.
-
-## Publish the website
-
-The GitHub Pages site is in `docs/`. In the repository, open **Settings → Pages**, choose **Deploy from a branch**, select `main` and `/docs`, then save. GitHub will publish the site at `https://talal-qadir.github.io/VAYLO.stream/`.
-
----
-<p align="center">Made with ❤️ for the open-source community.</p>
+VAYLO is distributed under the [MIT License](LICENSE).
